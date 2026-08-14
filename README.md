@@ -38,6 +38,14 @@ Map Life Multiverse 是一个可复用的 Codex Skill，用于进行证据驱动
 4. **风险属于战略本身**：每条路线都包含隐性成本、依赖风险、机会成本和预警信号。
 5. **隐私最小化**：使用者可以跳过敏感问题，只提供对分析真正必要的信息。
 
+## 虚构示例
+
+[![人生多元宇宙虚构示例报告预览](examples/demo-report-preview.png)](examples/demo-report.html)
+
+仓库提供了一份[完整的交互式 HTML 示例报告](examples/demo-report.html)，用 2186 年火星穹顶生态维护员这一科幻案例，展示证据摘要、平行人生地图、可调路线比较、风险架构和可逆实验。示例中的世界、人物、制度、经历、评分、路线和数字均为虚构构造，不对应现实中的任何个人或组织。
+
+下载 `examples/demo-report.html` 后，可直接使用浏览器打开；文件不依赖外部服务，也不会上传数据。
+
 ## 安装
 
 ### 仓库级使用
@@ -138,4 +146,3 @@ $map-life-multiverse
 ## License
 
 [MIT License](LICENSE)
-
