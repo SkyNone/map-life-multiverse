@@ -1,0 +1,4 @@
+interface:
+  display_name: "人生多元宇宙研究"
+  short_description: "用个人证据、外部趋势与可验证实验，探索多元人生未来"
+  default_prompt: "使用 $map-life-multiverse 帮我盘点人生证据、研究外部变化，并设计多个可验证的平行未来。"
